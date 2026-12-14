@@ -157,18 +157,6 @@ export const projects = [
     image: "/projects/veritas-ai.png",
   },
   {
-    title: "Namma Trust",
-    description:
-      "AI-driven event congestion forecasting and resource recommendation for Bangalore City Traffic Police — built for the Flipkart Grid Hackathon Event-Driven Congestion problem statement.",
-    tags: ["React", "TypeScript", "FastAPI", "Python"],
-    link: "https://namma-trust.vercel.app",
-    github: "https://github.com/Shashank-V-A/Namma-Trust",
-    category: "Web2",
-    year: "2026",
-    accent: "#1e4d2b",
-    image: "/projects/namma-trust.png",
-  },
-  {
     title: "RankMint",
     description:
       "Creator analytics platform that scores YouTube and X influencers from live API data — authenticity, growth, brand fit, and a composite RankMint score for campaign vetting.",
