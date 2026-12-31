@@ -36,7 +36,7 @@ export const stats = [
 export const aboutContent = {
   headline: "Building products that people love to use",
   traits: ["Problem solver", "Team player", "Fast learner", "Detail oriented"],
-  brightWordsUrl: "https://brightwords.in",
+  brightWordsUrl: "https://brightwords-two.vercel.app",
   bio: [
     "I am an enthusiastic learner and aspiring software engineer with a strong passion for building modern web applications. I focus on creating seamless user experiences and developing reliable, efficient backend systems.",
     "I am also the Co-Founder of BrightWords, an AI-powered assistive learning platform designed to support children with special needs. Through BrightWords, I strive to leverage technology to promote accessibility, inclusivity, and enriched learning experiences for every child.",
@@ -89,6 +89,22 @@ export const experience: {
   certificateImage?: string;
   certificateImages?: string[];
 }[] = [
+  {
+    company: "Paytm",
+    role: "Onboarding Intern",
+    period: "Nov 2026 — Feb 2027",
+    location: "Bangalore, India",
+    description:
+      "Onboarding Intern on Paytm Pi Commerce, helping SMEs launch Meta campaigns and stay with them until the first advertisement goes live.",
+    highlights: [
+      "Partnered with SMEs to launch Meta campaigns on Facebook, Instagram, and WhatsApp Business",
+      "Conducted outreach calls and onboarded merchants through campaign setup until the first ad went live",
+    ],
+    logoUrl: "/logos/paytm.png",
+    tech: ["Merchant Onboarding", "Meta Ads", "Pi Commerce"],
+    current: true,
+    certificateImage: "/certificates/paytm-offer-1.png",
+  },
   {
     company: "Startup Haven",
     role: "Software Engineer Intern",

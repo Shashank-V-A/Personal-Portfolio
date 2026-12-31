@@ -33,11 +33,16 @@ function CompanyLogo({
 
   if (logoUrl) {
     return (
-      <div className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border/80 bg-white p-1.5">
+      <div
+        className={cn(
+          "relative flex h-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border/80 bg-white p-1.5",
+          company === "Paytm" ? "w-[4.75rem]" : "w-10"
+        )}
+      >
         <Image
           src={logoUrl}
           alt={`${company} logo`}
-          width={32}
+          width={company === "Paytm" ? 68 : 32}
           height={32}
           className="h-full w-full object-contain"
         />
